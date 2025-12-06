@@ -1,0 +1,9 @@
+.class
+*.log
+*.dat
+partida_guardada.dat
+.vscode/
+.idea/
+*.iml
+bin/
+out/
